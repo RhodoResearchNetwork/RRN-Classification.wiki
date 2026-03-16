@@ -6,4 +6,6 @@ To access [_Rhakhis_](https://list.worldfloraonline.org/rhakhis/ui/index.html) y
 
 [Rhakhis Handbook](https://plant-list-docs.rbge.info/rhakhis/) for how to use.
 
+See [Suggested Curatorial Workflow](https://github.com/RhodoResearchNetwork/RRN-Classification/wiki/Suggested-Curatorial-Workflow)
+
 
